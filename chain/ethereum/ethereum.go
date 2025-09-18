@@ -9,10 +9,10 @@ import (
 	"github.com/ethereum/go-ethereum/crypto"
 	"github.com/ethereum/go-ethereum/log"
 
-	"github.com/dapplink-labs/wallet-chain-account/chain"
-	"github.com/dapplink-labs/wallet-chain-account/config"
-	"github.com/dapplink-labs/wallet-chain-account/rpc/account"
-	common2 "github.com/dapplink-labs/wallet-chain-account/rpc/common"
+	"github.com/alan1-666/wallet-chain-account/chain"
+	"github.com/alan1-666/wallet-chain-account/config"
+	"github.com/alan1-666/wallet-chain-account/rpc/account"
+	common2 "github.com/alan1-666/wallet-chain-account/rpc/common"
 )
 
 const ChainName = "Ethereum"
@@ -54,6 +54,11 @@ func (c ChainAdaptor) ConvertAddress(req *account.ConvertAddressRequest) (*accou
 	}, nil
 }
 
+/**
+ * @description:地址校验
+ * @param {*account.ValidAddressRequest} req
+ * @return {*}
+ */
 func (c ChainAdaptor) ValidAddress(req *account.ValidAddressRequest) (*account.ValidAddressResponse, error) {
 	return nil, nil
 }

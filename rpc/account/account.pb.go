@@ -7,7 +7,7 @@
 package account
 
 import (
-	common "github.com/dapplink-labs/wallet-chain-account/rpc/common"
+	common "github.com/alan1-666/wallet-chain-account/rpc/common"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"

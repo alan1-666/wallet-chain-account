@@ -9,9 +9,9 @@ import (
 
 	"github.com/ethereum/go-ethereum/log"
 
-	"github.com/dapplink-labs/wallet-chain-account/chaindispatcher"
-	"github.com/dapplink-labs/wallet-chain-account/config"
-	wallet2 "github.com/dapplink-labs/wallet-chain-account/rpc/account"
+	"github.com/alan1-666/wallet-chain-account/chaindispatcher"
+	"github.com/alan1-666/wallet-chain-account/config"
+	wallet2 "github.com/alan1-666/wallet-chain-account/rpc/account"
 )
 
 func main() {
@@ -39,7 +39,7 @@ func main() {
 	}
 	reflection.Register(grpcServer)
 
-	log.Info("dapplink wallet rpc services start success", "port", conf.Server.Port)
+	log.Info("fun wallet rpc services start success", "port", conf.Server.Port)
 
 	if err := grpcServer.Serve(listen); err != nil {
 		log.Error("grpc server serve failed", "err", err)

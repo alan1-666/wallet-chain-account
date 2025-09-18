@@ -1,6 +1,6 @@
 package chain
 
-import "github.com/dapplink-labs/wallet-chain-account/rpc/account"
+import "github.com/alan1-666/wallet-chain-account/rpc/account"
 
 type IChainAdaptor interface {
 	GetSupportChains(req *account.SupportChainsRequest) (*account.SupportChainsResponse, error)

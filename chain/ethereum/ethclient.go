@@ -17,8 +17,8 @@ import (
 	"github.com/ethereum/go-ethereum/log"
 	"github.com/ethereum/go-ethereum/rpc"
 
-	"github.com/dapplink-labs/wallet-chain-account/common/global_const"
-	"github.com/dapplink-labs/wallet-chain-account/common/retry"
+	"github.com/alan1-666/wallet-chain-account/common/global_const"
+	"github.com/alan1-666/wallet-chain-account/common/retry"
 )
 
 const (
